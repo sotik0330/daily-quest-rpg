@@ -1,0 +1,25 @@
+{
+  "name": "Daily Quest RPG",
+  "short_name": "DailyQuest",
+  "description": "Прокачай себя — один день за раз",
+  "start_url": "/daily-quest-rpg/",
+  "scope": "/daily-quest-rpg/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a1a",
+  "theme_color": "#0a0a1a",
+  "icons": [
+    {
+      "src": "/daily-quest-rpg/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/daily-quest-rpg/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ]
+}
